@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 const Hero = () => {
   return (
     <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-grid px-6 pt-20">
-      {/* Glow orb */}
       <div className="pointer-events-none absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2">
         <div className="h-[500px] w-[500px] rounded-full bg-primary/5 blur-[120px] animate-pulse-glow" />
       </div>
@@ -25,8 +24,7 @@ const Hero = () => {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="mb-4 text-4xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl"
         >
-          Rodrigo{" "}
-          <span className="gradient-text">Furstenau</span>
+          Rodrigo <span className="gradient-text">Furstenau</span>
         </motion.h1>
 
         <motion.p
@@ -35,7 +33,7 @@ const Hero = () => {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mb-3 font-mono text-sm text-muted-foreground sm:text-base"
         >
-          Desenvolvedor Full Stack · React · Next.js · TypeScript · Java
+          Desenvolvedor Full Stack · React · Next.js · JavaScript · Java
         </motion.p>
 
         <motion.p
@@ -96,7 +94,6 @@ const Hero = () => {
         </motion.div>
       </div>
 
-      {/* Bottom fade */}
       <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
     </section>
   );

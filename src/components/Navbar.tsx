@@ -15,19 +15,22 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-xl">
       <div className="container mx-auto flex items-center justify-between px-6 py-4">
-        <a href="#" className="font-mono text-sm font-semibold tracking-wider text-primary">
+        <a
+          href="#"
+          className="font-mono text-sm font-semibold tracking-wider text-primary"
+        >
           {"<RF />"}
         </a>
 
         {/* Desktop */}
         <ul className="hidden gap-8 md:flex">
-          {links.map((l) => (
-            <li key={l.href}>
+          {links.map((link) => (
+            <li key={link.href}>
               <a
-                href={l.href}
+                href={link.href}
                 className="text-sm text-muted-foreground transition-colors hover:text-primary"
               >
-                {l.label}
+                {link.label}
               </a>
             </li>
           ))}
@@ -53,14 +56,14 @@ const Navbar = () => {
             className="overflow-hidden border-t border-border/50 bg-background/95 backdrop-blur-xl md:hidden"
           >
             <ul className="flex flex-col gap-1 px-6 py-4">
-              {links.map((l) => (
-                <li key={l.href}>
+              {links.map((link) => (
+                <li key={link.href}>
                   <a
-                    href={l.href}
+                    href={link.href}
                     onClick={() => setOpen(false)}
                     className="block rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-primary"
                   >
-                    {l.label}
+                    {link.label}
                   </a>
                 </li>
               ))}

@@ -22,7 +22,9 @@ const Contact = () => {
           </p>
 
           <a
-            href="mailto:rodrigofcannabrava@gmail.com"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=rodrigofcannabrava@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mb-8 inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all hover:shadow-lg hover:shadow-primary/25"
           >
             <Mail size={18} />
@@ -55,7 +57,8 @@ const Contact = () => {
       {/* Footer */}
       <div className="container mx-auto mt-12 border-t border-border/40 pt-4 text-center">
         <p className="font-mono text-xs text-muted-foreground/60">
-          © {new Date().getFullYear()} Rodrigo Furstenau. Feito com React & Tailwind CSS.
+          © {new Date().getFullYear()} Rodrigo Furstenau. Feito com React &
+          Tailwind CSS.
         </p>
       </div>
     </section>

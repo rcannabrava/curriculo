@@ -33,7 +33,8 @@ const Hero = () => {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mb-3 font-mono text-sm text-muted-foreground sm:text-base"
         >
-          Desenvolvedor Full Stack · React · Next.js · JavaScript · Java
+          Desenvolvedor Full Stack · React · Next.js · TypeScript · JavaScript ·
+          Java
         </motion.p>
 
         <motion.p
@@ -44,7 +45,7 @@ const Hero = () => {
         >
           Estudante de Ciência da Computação no IBMR, Rio de Janeiro.
           <br />
-          Inglês avançado — Intercâmbio em San Francisco (EUA).
+          Intercâmbio em San Francisco (EUA).
         </motion.p>
 
         <motion.div
